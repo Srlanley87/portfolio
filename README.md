@@ -5,8 +5,8 @@ Aba, Nigeria (remote) · stanwoye11@gmail.com · [YouTube @coraldude_yt](https:/
 
 ## Highlights
 - 🥇 **1st place of 11,128 entries** — Undervisited Radar, make.fun (Dec 2026), highest hidden-set score
-- 🏆 **Winner, SOPA CODE** school coding hackathon
-- ✍️ **SOPA Best Writer** award
+- 🏆 **Winner, SOPA CODE** school coding hackathon (Jul 2026)
+- ✍️ **SOPA Best Writer** award (Jul 2026)
 - 🎮 Building **Emberline**, a deck-builder tower-defense game (single-file HTML5 Canvas), entered in the OpenGame jam
 - 📺 Daily YouTube production pipeline — research, scripting, voice, editing, analytics
 
